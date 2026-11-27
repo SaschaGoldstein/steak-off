@@ -15,7 +15,7 @@ window.STEAKOFF_CONFIG = {
   ownerUid: "HXDG4pE0ZgbTtkJyQldpNgVIJmz1",
   event: {
     datum: "2026-11-28",
-    uur: "",
+    uur: "18:00",
     adres: "Edelgesteentenstraat 53, 2600 Berchem"
   }
 };
